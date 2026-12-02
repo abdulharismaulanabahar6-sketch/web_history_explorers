@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Explorer - Kuis Sejarah Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 1. Halaman Utama -->
+        <section id="home-screen" class="screen active">
+            <div class="badge">PROYEK GAME EDUKASI #10</div>
+            <h1>HISTORY <span>EXPLORER</span></h1>
+            <p class="subtitle">Uji wawasanmu tentang perjalanan sejarah bangsa Indonesia dari masa kerajaan hingga era kemerdekaan dan reformasi.</p>
+            
+            <div class="info-box">
+                <div class="info-item">
+                    <strong>100</strong>
+                    <span>Bank Soal</span>
+                </div>
+                <div class="info-item">
+                    <strong>10</strong>
+                    <span>Soal / Sesi</span>
+                </div>
+                <div class="info-item">
+                    <strong>+10</strong>
+                    <span>Poin / Benar</span>
+                </div>
+            </div>
+
+            <!-- 2. Tombol Mulai & 3. Tombol Instruksi -->
+            <div class="btn-group">
+                <button id="start-btn" class="btn btn-primary">Mulai Permainan</button>
+                <button id="instruction-btn" class="btn btn-outline">Cara Bermain</button>
+            </div>
+        </section>
+
+        <!-- 3. Halaman Instruksi -->
+        <section id="instruction-screen" class="screen">
+            <h2>Cara Bermain</h2>
+            <ul class="instruction-list">
+                <li><strong>1. Pilih Sesi:</strong> Setiap permainan akan mengambil 10 soal secara acak dari total 100 bank soal sejarah Indonesia.</li>
+                <li><strong>2. Pilih Jawaban:</strong> Klik salah satu dari 4 pilihan jawaban (A, B, C, atau D) yang menurutmu paling tepat.</li>
+                <li><strong>3. Feedback Langsung:</strong> Sistem akan langsung memberitahu apakah jawabanmu benar atau salah beserta penjelasannya.</li>
+                <li><strong>4. Skor Akhir:</strong> Setiap jawaban benar bernilai <strong>10 poin</strong> (Maksimal 100 poin).</li>
+            </ul>
+            <button id="back-home-btn" class="btn btn-primary">Kembali ke Menu</button>
+        </section>
+
+        <!-- 4. Halaman Permainan -->
+        <section id="game-screen" class="screen">
+            <div class="game-header">
+                <div class="progress-info">Soal <span id="question-number">1</span> / <span id="total-questions">10</span></div>
+                <!-- 5. Sistem Skor -->
+                <div class="score-badge">Skor: <span id="current-score">0</span></div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+
+            <div class="question-card">
+                <p id="question-text">Memuat pertanyaan...</p>
+            </div>
+
+            <div id="options-container" class="options-grid">
+                <!-- Pilihan jawaban akan dimuat oleh JavaScript -->
+            </div>
+
+            <!-- 6. Feedback Benar / Salah -->
+            <div id="feedback-box" class="feedback hidden">
+                <p id="feedback-text"></p>
+            </div>
+
+            <button id="next-btn" class="btn btn-primary hidden">Soal Berikutnya</button>
+        </section>
+
+        <!-- 7. Halaman Hasil Akhir -->
+        <section id="result-screen" class="screen">
+            <div class="badge">PERMAINAN SELESAI</div>
+            <h2>Hasil Akhir</h2>
+            
+            <div class="final-score-circle">
+                <span id="final-score">0</span>
+                <small>POIN</small>
+            </div>
+
+            <p id="result-message" class="result-message"></p>
+            
+            <div class="stats-summary">
+                <p>Jawaban Benar: <strong id="correct-count">0</strong></p>
+                <p>Jawaban Salah: <strong id="wrong-count">0</strong></p>
+            </div>
+
+            <!-- 8. Tombol Main Kembali -->
+            <div class="btn-group">
+                <button id="restart-btn" class="btn btn-primary">Main Kembali</button>
+                <button id="home-btn" class="btn btn-outline">Halaman Utama</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
